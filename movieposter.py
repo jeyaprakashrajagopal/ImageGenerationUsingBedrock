@@ -49,7 +49,7 @@ def lambda_handler(event, context):
         Key=poster_name
     )
 
-    # Generate presigned URL
+    # 5. Generate presigned URL
     response_presigned_url = client_s3.generate_presigned_url(
         ClientMethod='get_object',
         Params={
